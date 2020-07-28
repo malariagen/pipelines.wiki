@@ -9,3 +9,4 @@
 |---|---|
 | [Generation of Antigenic Diversity in Plasmodium falciparum by Structured Rearrangement of Var Genes During Mitosis](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004812)  |  This paper describes lineage experiment. |  
 | [Whole genome sequencing of Plasmodium falciparum from dried blood spots using selective whole genome amplification](https://malariajournal.biomedcentral.com/articles/10.1186/s12936-016-1641-7)  | sWGA method paper |
+| [Plasmodium falciparum Community Project "pf6"](https://www.malariagen.net/resource/26) | pf6 resources |
