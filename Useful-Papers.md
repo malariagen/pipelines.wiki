@@ -12,3 +12,4 @@
 | [Plasmodium falciparum Community Project "pf6"](https://www.malariagen.net/resource/26) | pf6 resources |
 | [Genetic surveillance in the Greater Mekong Subregion](https://www.medrxiv.org/content/10.1101/2020.07.23.20159624v1) | |
 | [Indels, structural variation, and recombination drive genomic diversity in Plasmodium falciparum](https://genome.cshlp.org/content/26/9/1288) | | 
+| [Thomas Otto PacBio data] (http://www.ncbi.nlm.nih.gov/pubmed/29862326) | |
