@@ -14,7 +14,8 @@ Nodes with at least 10GB RAM per sample
 300 TB = 20GB/sample x 15k samples
  
  
-Resource Required to Process All Parasite Samples for PF8.0:
+# Resource Required to Process All Parasite Samples for PF8.0:
+
 ### RAM:
 1 machine with at least 175GB RAM.  We would only need this large RAM machine for a couple of weeks.
 Many smaller nodes with at least 20 GB RAM to process remainder of parasite pipelines
